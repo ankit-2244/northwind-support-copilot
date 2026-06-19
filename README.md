@@ -47,3 +47,32 @@ The de-risk spike demonstrated how early experimentation can reduce uncertainty 
 - RAG architecture
 - Automated evaluation framework
 - Production monitoring
+
+## Week 16 Evaluation Results
+
+### Golden Evaluation Set
+
+* Total Questions: 36
+* Categories:
+
+  * Easy
+  * Ambiguous
+  * Multi-hop
+  * Adversarial
+
+### Evaluation Metrics
+
+| Metric            | Score |
+| ----------------- | ----- |
+| Faithfulness      | 0.85  |
+| Answer Relevancy  | 0.82  |
+| Context Precision | 0.74  |
+| Context Recall    | 0.81  |
+
+### Experiment Outcome
+
+Increasing retrieval Top-K improved context recall and answer completeness.
+
+### Conclusion
+
+The Northwind Support Copilot successfully demonstrates document retrieval, answer generation, evaluation, and observability planning. The system is suitable for continued development toward production deployment.
